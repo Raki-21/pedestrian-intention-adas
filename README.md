@@ -1,6 +1,8 @@
 # Pedestrian Intention Prediction ADAS
 
-This project simulates an **Advanced Driver Assistance System (ADAS)** that predicts whether pedestrians intend to cross the road and determines the appropriate safety response.
+This project simulates an Advanced Driver Assistance System (ADAS) that predicts whether pedestrians intend to cross the road and determines the appropriate safety response.
+
+![Simulation Output](src/screenshots/multi_ped_demo.png)
 
 ## Features
 
@@ -12,16 +14,10 @@ This project simulates an **Advanced Driver Assistance System (ADAS)** that pred
   - Monitor
   - Warning
   - Emergency Brake
-- Simulation visualization using Matplotlib
-- CSV logging of simulation data
 
-## Technology Stack
+  ## Setup and Run
 
-- Python
-- Matplotlib
-- CSV
-
-## How to Run
-
+1. Clone the repository:
 ```bash
-python src/main.py
+git clone https://github.com/Raki-21/pedestrian-intention-adas.git
+cd pedestrian-intention-adas
